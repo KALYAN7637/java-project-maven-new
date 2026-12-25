@@ -65,7 +65,7 @@
                 <version>3.3.1</version>
             </plugin>
 
-            <!-- SonarQube Maven Scanner -->
+            <!-- SonarQube Maven Scannerr -->
             <plugin>
                 <groupId>org.sonarsource.scanner.maven</groupId>
                 <artifactId>sonar-maven-plugin</artifactId>

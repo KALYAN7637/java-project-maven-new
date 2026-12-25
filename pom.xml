@@ -47,7 +47,7 @@
 
         <plugins>
 
-            <!-- Maven Compiler -->
+            <!-- Maven Compileuuur -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
